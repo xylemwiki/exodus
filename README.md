@@ -1,2 +1,2 @@
 # exodus
-Dominion Exodus - Uncomplete
+exodus
